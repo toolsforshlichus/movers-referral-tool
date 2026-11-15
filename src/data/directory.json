@@ -28680,6 +28680,21 @@
     "url": "https://www.chabad.org/jewish-centers/Maple/Hebrew-School/JRCC-Maple-Hebrew-School"
   },
   {
+    "id": "7092752",
+    "name": "Jewishksa ",
+    "shliach": "Rabbi Peretz Garelik",
+    "phone": "917-361-8832",
+    "website": "",
+    "address": "485 Empire Blvd",
+    "city": "Brooklyn",
+    "state": "NY",
+    "zip": "11225",
+    "lat": 40.6644891,
+    "lng": -73.9461541,
+    "type": "",
+    "url": "https://www.chabad.org/jewish-centers/Brooklyn/Jewishksa"
+  },
+  {
     "id": "7105371",
     "name": "Chabad Oceanview Jewish Center",
     "shliach": "Rabbi David Okunov",
@@ -29638,5 +29653,20 @@
     "lng": -83.8762643,
     "type": "",
     "url": "https://www.chabad.org/jewish-centers/Covington/Chabad-at-Oxford-College-of-Emory-University"
+  },
+  {
+    "id": "7589063",
+    "name": "Chabad of Pomona",
+    "shliach": "Rabbi Zev Frimerman",
+    "phone": "608-475-0712",
+    "website": "",
+    "address": "30 Cornell Peak",
+    "city": "Pomona",
+    "state": "NY",
+    "zip": "10970",
+    "lat": 41.1997964,
+    "lng": -74.0537615,
+    "type": "",
+    "url": "https://www.chabad.org/jewish-centers/Pomona/Chabad-of-Pomona"
   }
 ]
