@@ -29668,5 +29668,35 @@
     "lng": -74.0537615,
     "type": "",
     "url": "https://www.chabad.org/jewish-centers/Pomona/Chabad-of-Pomona"
+  },
+  {
+    "id": "7633624",
+    "name": "Little Lights Preschool ",
+    "shliach": "Mrs. Mina Gansburg",
+    "phone": "954-427-7788",
+    "website": "",
+    "address": "3700 Coconut Creek Parkway",
+    "city": "Coconut Creek",
+    "state": "FL",
+    "zip": "33066",
+    "lat": 26.2446283,
+    "lng": -80.1725075,
+    "type": "Preschool",
+    "url": "https://www.chabad.org/jewish-centers/Coconut-Creek/Preschool/Little-Lights-Preschool"
+  },
+  {
+    "id": "7648205",
+    "name": "Chabad of Ellenville ",
+    "shliach": "Rabbi Yakov Raskin",
+    "phone": "845-647-4450",
+    "website": "",
+    "address": "66 Westwood Ave",
+    "city": "Ellenville",
+    "state": "NY",
+    "zip": "12428",
+    "lat": 41.7182978,
+    "lng": -74.4081182,
+    "type": "Chabad House",
+    "url": "https://www.chabad.org/jewish-centers/Ellenville/Synagogue/Chabad-of-Ellenville"
   }
 ]
