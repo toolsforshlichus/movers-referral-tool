@@ -9690,21 +9690,6 @@
     "url": "https://www.chabad.org/jewish-centers/Pittsburgh/Mikveh/Mikvah-Lubavitch"
   },
   {
-    "id": "120046",
-    "name": "Chabad Coastal Hebrew School",
-    "shliach": "Rabbi Yeruchem Eilfort",
-    "phone": "760-943-8891",
-    "website": "",
-    "address": "7740 El Camino Real",
-    "city": "Carlsbad",
-    "state": "CA",
-    "zip": "92009",
-    "lat": 33.0828026,
-    "lng": -117.2667891,
-    "type": "Hebrew School",
-    "url": "https://www.chabad.org/jewish-centers/Carlsbad/Hebrew-School/Chabad-Coastal-Hebrew-School"
-  },
-  {
     "id": "120057",
     "name": "Gan Chabad Preschool Early Childhood Campus",
     "shliach": "Rabbi Amitai Yemini",
@@ -29698,5 +29683,20 @@
     "lng": -74.4081182,
     "type": "Chabad House",
     "url": "https://www.chabad.org/jewish-centers/Ellenville/Synagogue/Chabad-of-Ellenville"
+  },
+  {
+    "id": "7654236",
+    "name": "Chabad Mikvah of Howard Beach",
+    "shliach": "Mrs. Zeldi Richter",
+    "phone": "917-776-7748",
+    "website": "",
+    "address": "",
+    "city": "Howard Beach",
+    "state": "NY",
+    "zip": "",
+    "lat": 40.67121,
+    "lng": -73.8651392,
+    "type": "Mikveh",
+    "url": "https://www.chabad.org/jewish-centers/Howard-Beach/Mikveh/Chabad-Mikvah-of-Howard-Beach"
   }
 ]
