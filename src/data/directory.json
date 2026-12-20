@@ -15660,21 +15660,6 @@
     "url": "https://www.chabad.org/jewish-centers/New-York/Synagogue/Jewish-Latin-Center"
   },
   {
-    "id": "867347",
-    "name": "Gan Chabad Preschool",
-    "shliach": "Mrs. Fruma Resnick",
-    "phone": "925-846-0700",
-    "website": "www.JewishTriValley.com/preschool",
-    "address": "5541 Blackbird Drive",
-    "city": "Pleasanton",
-    "state": "CA",
-    "zip": "94566",
-    "lat": 37.6775942,
-    "lng": -121.893726,
-    "type": "Preschool",
-    "url": "https://www.chabad.org/jewish-centers/Pleasanton/Preschool/Gan-Chabad-Preschool"
-  },
-  {
     "id": "878203",
     "name": "Chabad Center for Jewish Life - Mountain Lakes | Boonton | Denville",
     "shliach": "Rabbi Levi Dubinsky",
@@ -29698,5 +29683,20 @@
     "lng": -73.8651392,
     "type": "Mikveh",
     "url": "https://www.chabad.org/jewish-centers/Howard-Beach/Mikveh/Chabad-Mikvah-of-Howard-Beach"
+  },
+  {
+    "id": "7668125",
+    "name": "Los Altos Chabad - Community House",
+    "shliach": "Rabbi Ezzy Schusterman",
+    "phone": "650-241-8770",
+    "website": "",
+    "address": "1758 Marich Way",
+    "city": "Mountain View",
+    "state": "CA",
+    "zip": "94040",
+    "lat": 37.3911681,
+    "lng": -122.097184,
+    "type": "Chabad House",
+    "url": "https://www.chabad.org/jewish-centers/Mountain-View/Synagogue/Los-Altos-Chabad-Community-House"
   }
 ]
